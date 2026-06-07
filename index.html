@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Surf Para Todos - Canavieiras, BA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+   
+
+</head>
+<body>
+    <!-- ============================================
+         NAVBAR
+         ============================================ -->
+    <nav class="navbar">
+        <div class="navbar-content container">
+            <div class="navbar-logo">🌊 Surf Para Todos</div>
+            <ul class="navbar-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#aulas">Aulas</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION + EQUIPE
+         ============================================ -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>SURF PARA TODOS</h1>
+            <p class="subtitle">Inclusão, esporte e transformação social através do surf.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('participacao').scrollIntoView({behavior: 'smooth'})">Faça sua inscrição</button>
+                <button class="btn btn-secondary-white" onclick="document.getElementById('sobre').scrollIntoView({behavior: 'smooth'})">Conheça o projeto</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Equipe integrada ao Home -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Conheça quem está à frente</h2>
+            <div class="team-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop" alt="Instrutor" class="team-member-photo">
+                    <h4>Carlos Mendes</h4>
+                    <p class="role">Instrutor de Surf</p>
+                    <p>Com mais de 15 anos de experiência no surf, Carlos é apaixonado por compartilhar a arte do surf com todos, especialmente com crianças e adolescentes da comunidade.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop" alt="Coordenadora" class="team-member-photo">
+                    <h4>Marina Silva</h4>
+                    <p class="role">Coordenadora do Projeto</p>
+                    <p>Marina dedica-se à coordenação do projeto, garantindo que cada aluno receba o melhor atendimento e oportunidades de crescimento através do esporte.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO SOBRE O PROJETO
+         ============================================ -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2>Sobre o Projeto</h2>
+            
+            <div class="about-content">
+                <div>
+                    <h3>Nossa História</h3>
+                    <p>O Projeto Surf Para Todos nasceu da necessidade de oferecer oportunidades de inclusão social e desenvolvimento pessoal para crianças e adolescentes de Canavieiras, Bahia. Reconhecendo o potencial transformador do surf, criamos uma escola gratuita vinculada à Associação de Surf de Canavieiras.</p>
+                    <p>Acreditamos que o esporte é um instrumento poderoso de mudança social, capaz de desenvolver habilidades, confiança e valores essenciais para a vida. Através do surf, buscamos oferecer não apenas técnica e segurança, mas também esperança e perspectivas de futuro.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=500&h=400&fit=crop" alt="Praia de Canavieiras" class="about-image">
+            </div>
+
+            <div class="about-content" style="margin-top: var(--spacing-2xl);">
+                <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=500&h=400&fit=crop" alt="Comunidade" class="about-image">
+                <div>
+                    <h3>Realidade Social</h3>
+                    <p>Canavieiras é uma comunidade litorânea com grande potencial, mas muitos jovens enfrentam desafios socioeconômicos que limitam suas oportunidades. Muitas famílias têm dificuldade em acessar atividades esportivas de qualidade.</p>
+                    <p>Nosso projeto atua como ponte, oferecendo acesso gratuito ao surf, equipamentos, instrução profissional e um ambiente acolhedor onde cada pessoa é valorizada. Acreditamos que todos merecem a chance de descobrir seu potencial.</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: var(--spacing-2xl);">Linha do Tempo</h3>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2018</div>
+                    <div class="timeline-description">Fundação do projeto com primeiras aulas experimentais na praia de Canavieiras.</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2019</div>
+                    <div class="timeline-description">Formalização da parceria com a Associação de Surf de Canavieiras e expansão para 50 alunos.</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-description">Adaptação às restrições sanitárias com programas online e atividades na praia com segurança.</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-description">Alcance de 150 alunos ativos e primeira competição comunitária de surf.</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-description">Consolidação como referência em educação social através do surf na região.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO MISSÃO, VISÃO E VALORES
+         ============================================ -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Missão, Visão e Valores</h2>
+            <div class="mvv-grid">
+                <div class="card">
+                    <div class="mvv-icon">🎯</div>
+                    <h4>Missão</h4>
+                    <p>Oferecer educação de qualidade através do surf, promovendo inclusão social, desenvolvimento pessoal e transformação de vidas em Canavieiras.</p>
+                </div>
+                <div class="card">
+                    <div class="mvv-icon">🌟</div>
+                    <h4>Visão</h4>
+                    <p>Ser referência em educação social através do esporte, criando oportunidades iguais e inspirando gerações a alcançar seus sonhos.</p>
+                </div>
+                <div class="card">
+                    <div class="mvv-icon">❤️</div>
+                    <h4>Valores</h4>
+                    <p>Inclusão, respeito, segurança, sustentabilidade, comunidade e transformação social através do esporte e da educação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO COMO FUNCIONAM AS AULAS
+         ============================================ -->
+    <section id="aulas" class="section">
+        <div class="container">
+            <h2>Como Funcionam as Aulas</h2>
+            <div class="aulas-grid">
+                <div class="aula-item card">
+                    <h4>👥 Quem Pode Participar</h4>
+                    <p>Crianças e adolescentes de 6 a 18 anos, de qualquer nível de experiência. Não é necessário ter experiência prévia com surf. Aulas inclusivas para todos os públicos.</p>
+                </div>
+                <div class="aula-item card">
+                    <h4>📅 Frequência</h4>
+                    <p>Aulas acontecem 3 vezes por semana, com turmas nos períodos matutino e vespertino. Cada aula tem duração de 1 hora, incluindo aquecimento, técnica e prática na água.</p>
+                </div>
+                <div class="aula-item card">
+                    <h4>🛟 Segurança</h4>
+                    <p>Todos os alunos recebem coletes salva-vidas, instruções de segurança e são supervisionados por instrutores certificados. Condições de mar são monitoradas constantemente.</p>
+                </div>
+                <div class="aula-item card">
+                    <h4>🏄 Equipamentos</h4>
+                    <p>Pranchas de surf, coletes e todos os equipamentos necessários são fornecidos gratuitamente. Cada aluno tem seu kit personalizado durante o curso.</p>
+                </div>
+                <div class="aula-item card">
+                    <h4>🎓 Metodologia</h4>
+                    <p>Ensino progressivo com foco em técnica, segurança e desenvolvimento pessoal. Aulas adaptadas ao nível de cada aluno, do iniciante ao avançado.</p>
+                </div>
+                <div class="aula-item card">
+                    <h4>🌍 Impacto Social</h4>
+                    <p>Além do surf, desenvolvemos valores de comunidade, respeito ao meio ambiente e responsabilidade social. Muitos alunos se tornam multiplicadores do projeto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO DEPOIMENTOS
+         ============================================ -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Depoimentos de Alunos</h2>
+            <div class="testimonials-grid">
+                <div class="card">
+                    <p class="testimonial-text">"O Projeto Surf Para Todos mudou minha vida. Encontrei confiança, amigos e uma paixão que nunca imaginei ter. Obrigado por acreditar em mim!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop" alt="João" class="testimonial-photo">
+                        <div>
+                            <div class="testimonial-name">João Silva</div>
+                            <div style="font-size: 0.85rem; color: var(--texto-secundario);">Aluno há 2 anos</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <p class="testimonial-text">"Nunca pensei que poderia surfar. Aqui no projeto descobri que sou capaz de muito mais do que imaginava. A equipe é incrível e acolhedora!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop" alt="Ana" class="testimonial-photo">
+                        <div>
+                            <div class="testimonial-name">Ana Costa</div>
+                            <div style="font-size: 0.85rem; color: var(--texto-secundario);">Aluna há 1 ano</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <p class="testimonial-text">"Além de aprender surf, aprendi sobre responsabilidade, amizade e respeito. O projeto nos ensina a ser melhores pessoas e cidadãos."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop" alt="Pedro" class="testimonial-photo">
+                        <div>
+                            <div class="testimonial-name">Pedro Oliveira</div>
+                            <div style="font-size: 0.85rem; color: var(--texto-secundario);">Aluno há 3 anos</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO GALERIA
+         ============================================ -->
+    <section id="galeria" class="section">
+        <div class="container">
+            <h2>Galeria de Fotos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=300&fit=crop" alt="Aula de surf">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=400&h=300&fit=crop" alt="Surfista em ação">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=400&h=300&fit=crop" alt="Praia ao entardecer">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop" alt="Comunidade de alunos">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?w=400&h=300&fit=crop" alt="Grupo de surfistas">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551958219-acbc608c6c4d?w=400&h=300&fit=crop" alt="Aula em grupo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO PARCEIROS
+         ============================================ -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Parceiros e Apoiadores</h2>
+            <p>O Projeto Surf Para Todos é possível graças ao apoio de organizações e empresas comprometidas com a transformação social.</p>
+            <div class="partners-grid">
+                <div class="partner-logo">Associação de Surf de Canavieiras</div>
+                <div class="partner-logo">Prefeitura de Canavieiras</div>
+                <div class="partner-logo">Instituto Social Local</div>
+                <div class="partner-logo">Empresa de Turismo Regional</div>
+            </div>
+            <div style="text-align: center; margin-top: var(--spacing-2xl);">
+                <p style="color: var(--texto-secundario); font-size: 1.1rem;">Você gostaria de apoiar nosso projeto? <a href="#contato" style="color: var(--azul-oceano); font-weight: 600;">Entre em contato conosco</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO FAÇA PARTE DO PROJETO
+         ============================================ -->
+    <section id="participacao" class="section">
+        <div class="container">
+            <h2>Faça Parte do Projeto</h2>
+            <p style="text-align: center; font-size: 1.1rem; margin-bottom: var(--spacing-2xl);">Existem várias formas de se envolver com o Projeto Surf Para Todos. Escolha a que melhor se adequa a você!</p>
+            <div class="participation-grid">
+                <div class="participation-card">
+                    <div class="participation-icon">🏄</div>
+                    <h4>Quero ser Aluno</h4>
+                    <p>Inscreva-se em nossas aulas gratuitas de surf. Vagas limitadas, inscrições abertas o ano todo. Aulas para todas as idades e níveis.</p>
+                    <button class="btn btn-primary" style="margin-top: var(--spacing-lg);">Inscrever-se</button>
+                </div>
+                <div class="participation-card">
+                    <div class="participation-icon">🤝</div>
+                    <h4>Quero ser Voluntário</h4>
+                    <p>Ajude-nos como instrutor, assistente ou apoio administrativo. Sua experiência e paixão pelo surf podem transformar vidas.</p>
+                    <button class="btn btn-primary" style="margin-top: var(--spacing-lg);">Voluntariar-se</button>
+                </div>
+                <div class="participation-card">
+                    <div class="participation-icon">💰</div>
+                    <h4>Quero Apoiar Financeiramente</h4>
+                    <p>Contribua com doações para manter o projeto funcionando, adquirir equipamentos e oferecer bolsas para mais alunos.</p>
+                    <button class="btn btn-primary" style="margin-top: var(--spacing-lg);">Fazer Doação</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO CONTATO
+         ============================================ -->
+    <section id="contato" class="section section-light">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-content">
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📱</div>
+                        <div class="contact-item-content">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/557399999999">(73) 9 9999-9999</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div class="contact-item-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:contato@surfparatodos.com">contato@surfparatodos.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-content">
+                            <h4>Localização</h4>
+                            <p>Praia de Canavieiras<br>Canavieiras, Bahia - Brasil<br>CEP: 45810-000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🕐</div>
+                        <div class="contact-item-content">
+                            <h4>Horário de Atendimento</h4>
+                            <p>Segunda a Sexta: 08h às 18h<br>Sábado: 08h às 12h<br>Domingo: Fechado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         RODAPÉ
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🌊 Projeto Surf Para Todos</h4>
+                    <p>Transformando vidas através do surf e da educação social em Canavieiras, Bahia.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#sobre">Sobre</a>
+                        <a href="#aulas">Aulas</a>
+                        <a href="#galeria">Galeria</a>
+                        <a href="#contato">Contato</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com" title="Facebook">f</a>
+                        <a href="https://instagram.com" title="Instagram">📷</a>
+                        <a href="https://youtube.com" title="YouTube">▶️</a>
+                        <a href="https://twitter.com" title="Twitter">𝕏</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Projeto Surf Para Todos. Todos os direitos reservados. | Desenvolvido com ❤️ para a comunidade de Canavieiras.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         SCRIPTS
+         ============================================ -->
+    <script>
+        // Função para lidar com o envio do formulário
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            // Simular envio (em produção, isso seria enviado para um servidor)
+            console.log('Formulário enviado:', { name, email, message });
+            
+            // Mostrar mensagem de sucesso
+            alert('Obrigado pela mensagem! Entraremos em contato em breve.');
+            
+            // Limpar formulário
+            event.target.reset();
+        }
+
+        // Efeito de scroll suave para links de navegação
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Adicionar classe ao navbar quando scrollar
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 4px 12px rgba(30, 111, 140, 0.15)';
+            } else {
+                navbar.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.05)';
+            }
+        });
+    </script>
+</body>
+</html>
